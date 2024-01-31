@@ -13,6 +13,8 @@ Welcome to the python_bins wiki!
 | 7   | save_dict_to_json | dict型のデータをjsonファイルとして、カレントディレクトリに保存する| 
 | 8   | save_json | jsonデータをjsonファイルとしてカレントディレクトリに保存する| 
 | 9   | load_json | カレントディレクトリのjsonデータをdictデータとして読み込む| 
+| 10  | untangle_obj | #listやdictなどが持つそれぞれの要素に関数を適用する（多次元構造に対応）| 
+
 
 ## category
 
